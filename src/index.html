@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+  <title>EdNuGa</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+        <div class="logo">
+          <h1>EdNuGa.dev</h1>
+          <img src="images/yo.png" alt="Poner foto personal" class="foto-perfil">
+        </div>
+        <nav class="nav">
+        <ul>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="../assets/CV_EdNuGa.pdf" class="cv" target="_blank">Descargar CV</a></li>
+        </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">
+        ☰
+        </div>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container">
+        <h2><span>Eduardo Núñez García</span></h2>
+        <p>Soy un desarrollador junior con ganas de trabajar y aprender por igual, tanto para disfrutar de este mundillo que tanto me gusta como seguir mejorando día a día.</p>
+        <a href="#proyectos" class="btn">Ver mis proyectos</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="proyectos" class="proyectos">
+  <div class="container">
+    <h2>Proyectos destacados</h2>
+    <p class="subtitulo">Algunos de los trabajos que he realizado:</p>
+
+    <div class="grid-proyectos">
+
+      <article class="card">
+        <img src="images/hundir_flota.png" alt="Captura proyecto 1">
+        <div class="card-content">
+          <h3>Hundir la flota:</h3>
+          <p>Este proyecto es el juego de hundir la flota hecho con Python y la librería Tkinter.</p>
+          <p>El proyecto tiene una base sólida y ofrece una interfaz de juego: un tablero y una generación de barcos aleatoria, también tiene el sistema para marcar las casillas y reconocer si es un barco o es agua.</p>
+          <p>También dispone de la creación de usuarios y necesita registrarse dos jugadores para iniciar la partida, sin embargo el proyecto está inconcluso por lo que su función actual es encontrar los barcos en el menor de intentos posible (Tiene un contador que muestra al finalizar la partida).</p>
+          <div class="card-links">
+            <a href="https://github.com/EdNuGa/Hundir-la-flota-TKinter/tree/main/hundir_flota_tkinter" target="_blank">Repositorio</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/restauran.jpg" alt="Captura proyecto 2">
+        <div class="card-content">
+          <h3>Interfaz-restaurante:</h3>
+          <p>Este proyecto es una aplicación de gestión de restaurante desarrollada en Java Swing, utilizando JDBC con MySQL para la gestión de datos.</p>
+          <p>La aplicación permite a los usuarios (camareros y cocineros) gestionar mesas y pedidos eficientemente a través de una interfaz gráfica intuitiva.</p>
+          <p>Esta aplicación incluye soporte multilenguaje (catalán, español e inglés), cambio de temas visuales mediante FlatLaf (Gestor de temas), y un sistema de logs.</p>
+          <p>Los camareros pueden gestionar el estado de las mesas y procesar pedidos y pagos, mientras que los cocineros pueden monitorizar y actualizar el estado de los pedidos en la cocina.</p>
+          <div class="card-links">
+            <a href="https://github.com/BakerIsCoding/interfaz-restaurante" target="_blank">Repositorio</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="sobre-mi" class="sobre-mi">
+  <div class="container">
+    <h2>Sobre mí</h2>
+    <div class="sobre-mi-contenido">
+
+      <div class="texto">
+        <p>
+          Desde siempre me han gustado los ordenadores, tanto para el juego como la programación. Espero poder trabajar con ordenadores: desde su montaje o reparación, aunque conozca menos esta parte, hasta el uso de la programación o con el paquete de Office.
+        </p>
+      </div>
+
+      <div class="habilidades">
+        <h3>Tecnologías y herramientas</h3>
+        <ul class="grid-habilidades">
+          <li><i class="devicon-html5-plain colored"></i> HTML5</li>
+          <li><i class="devicon-css3-plain colored"></i> CSS3</li>
+          <li><i class="devicon-java-plain colored"></i> Java</li>
+          <li><i class="devicon-groovy-plain colored"></i> Groovy</li>
+          <li><i class="devicon-python-plain colored"></i> Python</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+  </main>
+<section id="contacto" class="contacto">
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <h3>Contacto</h3>
+    </div>
+    
+    <div class="footer-links">
+      <!--<a href="mailto:edu.nu.ga@gmail.com" aria-label="Email">
+        📧
+      </a>-->
+      <a href="https://github.com/EdNuGa" target="_blank" aria-label="GitHub">
+        <i class="devicon-github-original"></i>
+      </a>
+      <a href="https://linkedin.com/in/ednuga" target="_blank" aria-label="LinkedIn">
+        <i class="devicon-linkedin-plain"></i>
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Eduardo Núñez García. Todos los derechos reservados.</p>
+    </div>
+  </div>
+  </footer>
+</section>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
